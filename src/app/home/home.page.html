@@ -1,0 +1,30 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>
+      Mapa
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="mapa" id="mapId"></div>
+
+  <div class="botones-inferiores">
+
+    <ion-button (click)="obtenerPunto()">Localizar</ion-button>
+
+    <ion-button (click)="guardarPunto()">Guardar Punto</ion-button>
+
+    <ion-button (click)="trazarRuta()">Trazar</ion-button>
+
+    <ion-button class="btn-limpiar" (click)="limpiarRuta()">Limpiar</ion-button>
+
+    <ion-button class="btn-nueva" (click)="nuevaRuta()">Nueva Ruta</ion-button>
+
+    <ion-button class="btn-guardar" (click)="guardarRuta()">Guardar Ruta</ion-button>
+
+    <ion-button class="btn-ver" (click)="verRutas()">Ver Rutas</ion-button>
+  </div>
+  
+</ion-content>
